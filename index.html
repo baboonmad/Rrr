@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>RB Rabbit</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        background: radial-gradient(circle at bottom,
+            #0b0f2b,
+            #050814,
+            #02030a
+        );
+        color: #e8f6ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    /* stars */
+    body::before,
+    body::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+            radial-gradient(1px 1px at 20% 30%, white 50%, transparent 51%),
+            radial-gradient(1px 1px at 70% 60%, white 50%, transparent 51%),
+            radial-gradient(2px 2px at 40% 80%, white 50%, transparent 51%),
+            radial-gradient(1px 1px at 90% 20%, white 50%, transparent 51%),
+            radial-gradient(2px 2px at 10% 70%, white 50%, transparent 51%);
+        animation: stars 30s linear infinite;
+        opacity: 0.7;
+    }
+
+    body::after {
+        animation-duration: 55s;
+        opacity: 0.4;
+    }
+
+    .box {
+        position: relative;
+        z-index: 1;
+        background: rgba(10, 20, 60, 0.6);
+        backdrop-filter: blur(8px);
+        border-radius: 18px;
+        padding: 40px 50px;
+        max-width: 720px;
+        width: 90%;
+        box-shadow: 0 0 45px rgba(80,150,255,0.45);
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 56px;
+        letter-spacing: 5px;
+        margin-bottom: 25px;
+        text-shadow:
+            0 0 10px #6bdcff,
+            0 0 20px #3fa9ff,
+            0 0 40px #1b4fff;
+    }
+
+    .content {
+        line-height: 1.9;
+        font-size: 18px;
+        white-space: pre-line;
+    }
+
+    @keyframes stars {
+        from { transform: translateY(0); }
+        to { transform: translateY(-140px); }
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>RB Rabbit</h1>
+
+    <div class="content">
+เกณฑ์การเข้าแคลนดังต่อไปนี้
+เราจะไม่เทสแคลนแต่เราจะเข้าไปส่องรหัส
+เลเวล 40+
+เเรงค์ปัจจุบัน/อดีต
+ประวัติการเล่น
+ภาพรวม โซโล่/คู่/ทีม
+สถิติการเล่น
+โหมด 4v4
+จัดอันดับแบบจำกัดเวลา
+ตำแหน่ง
+อาวุธ
+ไอเทมที่อยากได้
+ฉายาต่างๆ
+    </div>
+</div>
+
+</body>
+</html>
